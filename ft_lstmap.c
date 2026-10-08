@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/06 14:31:01 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/09/06 21:26:36 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/10/08 04:15:43 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,10 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void*), void (*del)(void*))
 	t_list	*lst_new_head;
 	t_list	*lst_new_last;
 
+	lst_new_head = NULL;
 	if (!lst)
 		return (NULL);
-	lst_new_head = ft_lstnew(f(lst->content));
+	ft_lstadd_back(&lst_new_head, f(lst));
 	if (!lst_new_head)
 		return (NULL);
 	lst_new_last = lst_new_head;
@@ -28,7 +29,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void*), void (*del)(void*))
 		lst = lst->next;
 		if (!lst)
 			break ;
-		ft_lstadd_back(&lst_new_last, ft_lstnew(f(lst->content)));
+		ft_lstadd_back(&lst_new_last, f(lst));
 		lst_new_last = lst_new_last->next;
 		if (!lst_new_last)
 		{

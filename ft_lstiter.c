@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/06 13:57:00 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/09/06 21:27:41 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/10/08 03:58:54 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	ft_lstiter(t_list *lst, void (*f)(void*))
 {
 	while (lst)
 	{
-		f(lst->content);
+		f(lst);
 		lst = lst->next;
 	}
 }

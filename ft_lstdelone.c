@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/06 13:44:19 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/09/06 21:27:13 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/10/08 04:03:44 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,8 @@ void	ft_lstdelone(t_list *lst, void (*del)(void*))
 {
 	if (lst)
 	{
-		if (lst->content && del)
-			del(lst->content);
+		if (lst && del)
+			del(lst);
 		free(lst);
 	}
 }
