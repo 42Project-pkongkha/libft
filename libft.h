@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 03:48:49 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/10/08 04:13:08 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/11/04 17:04:47 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,7 @@
 # define LIBFT_H
 # include <stddef.h>
 # include <stdarg.h>
+# include <stdbool.h>
 
 typedef struct s_list
 {
@@ -34,6 +35,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len);
 char	*get_next_line(int fd);
 int		ft_abs(int n);
 int		ft_atoi(const char *nptr);
+bool	ft_atoi_isoverflow(const char *nptr);
 int		ft_isalnum(int c);
 int		ft_isalpha(int c);
 int		ft_isascii(int c);
