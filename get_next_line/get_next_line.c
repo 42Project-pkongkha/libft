@@ -6,15 +6,16 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/22 19:49:22 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/12/16 21:40:54 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:39:10 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
+
 #include <libft.h>
-#include <stdlib.h>
-#include <stddef.h>
 #include <stdbool.h>
+#include <stdlib.h>
+#include <sys/types.h>
 #include <unistd.h>
 
 /**

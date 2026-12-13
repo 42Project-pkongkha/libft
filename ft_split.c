@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/03 22:32:15 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/04/21 21:36:03 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:32:34 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ static void	*ft_substr_clear_ret_null(char **substr)
 
 	while (*substr)
 		free(*substr++);
-	free(substr_o);
+	free((void *)substr_o);
 	return (NULL);
 }
 
@@ -62,7 +62,7 @@ char	**ft_split(char const *s, char c)
 
 	if (!s)
 		return (NULL);
-	substrs = malloc((ft_count_substr(s, c) + 1) * sizeof(*substrs));
+	substrs = (char **)malloc((ft_count_substr(s, c) + 1) * sizeof(*substrs));
 	if (!substrs)
 		return (NULL);
 	substrs_o = substrs;
@@ -75,7 +75,7 @@ char	**ft_split(char const *s, char c)
 			break ;
 		*substrs = malloc(substr_len + 1);
 		if (!*substrs)
-			return (ft_substr_clear_ret_null(substrs_o));
+			return ((char **)ft_substr_clear_ret_null(substrs_o));
 		ft_strlcpy(*substrs++, s, substr_len + 1);
 		s += substr_len;
 	}

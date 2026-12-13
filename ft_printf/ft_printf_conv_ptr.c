@@ -6,11 +6,15 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 20:29:02 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/02/13 11:37:36 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:25:48 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <libft.h>
+#include <stddef.h>
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
+#include <sys/types.h>
 #include "ft_printf_conv.h"
 
 static size_t	count_digits(size_t num)
@@ -58,7 +62,7 @@ void	ft_printf_conv_ptr(struct s_ft_printf_info *pf_info, void *ptr,
 	}
 	else
 		digits = ft_printf_conv_p(buf, (size_t) ptr);
-	num_width = ft_max(digits, pf_info->precision) + 2 * (ptr != NULL);
+	num_width = ft_max(digits, pf_info->precision) + (2 * (ptr != NULL));
 	pf_info->pad = ' ';
 	if (!pf_info->left && pf_info->width > num_width)
 		ft_printf_buffer_pad(pf_buf, pf_info->pad, pf_info->width - num_width);

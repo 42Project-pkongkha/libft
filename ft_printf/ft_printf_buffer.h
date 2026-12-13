@@ -14,7 +14,6 @@
 # define FT_PRINTF_BUFFER_H
 # include <stdbool.h>
 # include <stddef.h>
-# include <sys/types.h>
 
 # define BUF_SIZE 4096
 

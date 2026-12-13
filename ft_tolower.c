@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 16:13:06 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/09/06 19:57:44 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:33:57 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,6 @@
 int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
-		return (c | 0x20);
+		return (c + 32);
 	return (c);
 }

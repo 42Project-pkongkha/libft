@@ -16,7 +16,7 @@
 
 int	ft_abs(int n)
 {
-	const int	mask = n >> (sizeof(int) * CHAR_BIT - 1);
+	const int	mask = n >> ((sizeof(int) * CHAR_BIT) - 1);
 
 	return ((n + mask) ^ mask);
 }

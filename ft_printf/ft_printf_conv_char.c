@@ -10,7 +10,10 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
 #include "ft_printf_conv.h"
+#include <sys/types.h>
 
 void	ft_printf_conv_char(struct s_ft_printf_info *pf_info, char ch,
 	struct s_ft_printf_buffer *pf_buf)

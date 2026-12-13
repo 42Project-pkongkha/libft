@@ -13,6 +13,7 @@
 #include "libft.h"
 #include <stdlib.h>
 
+// NOLINTBEGIN(clang-analyzer-optin.portability.UnixAPI)
 void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*ptr;
@@ -27,3 +28,4 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	ft_memset(ptr, 0, nmemb * size);
 	return (ptr);
 }
+// NOLINTEND(clang-analyzer-optin.portability.UnixAPI)

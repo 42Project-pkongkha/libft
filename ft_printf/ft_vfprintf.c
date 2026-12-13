@@ -6,12 +6,11 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/03 01:36:23 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/01/11 18:09:28 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:05:31 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-#include <libft.h>
 #include "ft_printf_buffer.h"
 #include "ft_printf_consume.h"
 #include "ft_printf_conv.h"

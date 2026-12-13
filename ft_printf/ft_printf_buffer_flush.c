@@ -11,6 +11,7 @@
 /* ************************************************************************** */
 
 #include "ft_printf_buffer.h"
+#include <sys/types.h>
 #include <unistd.h>
 
 bool	ft_printf_buffer_flush(struct s_ft_printf_buffer *ft_printf_buffer)

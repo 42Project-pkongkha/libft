@@ -13,6 +13,7 @@
 #include "libft.h"
 
 #include <search.h>
+#include <stddef.h>
 
 static ENTRY	*find(ENTRY item, ENTRY *items)
 {
@@ -55,7 +56,7 @@ ENTRY	*ft_hsearch(ENTRY item, ACTION action)
 
 	if (action == ENTER)
 		return (enter(item, items));
-	else if (action == FIND)
+	if (action == FIND)
 		return (find(item, items));
 	return (NULL);
 }

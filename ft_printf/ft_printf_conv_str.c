@@ -6,12 +6,15 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 18:46:43 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/10/11 11:13:00 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:13:22 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
 #include "ft_printf_conv.h"
 #include <libft.h>
+#include <sys/types.h>
 
 void	ft_printf_conv_str(struct s_ft_printf_info *pf_info, char *str,
 	struct s_ft_printf_buffer *pf_buf)

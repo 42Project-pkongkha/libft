@@ -77,6 +77,14 @@ ft_printf/ft_vfprintf.c \
 get_next_line/get_next_line.c \
 get_next_line/get_next_line_utils.c
 
+HEADERS = \
+ft_printf/ft_printf.h \
+ft_printf/ft_printf_buffer.h \
+ft_printf/ft_printf_consume.h \
+ft_printf/ft_printf_conv.h \
+get_next_line/get_next_line.h \
+libft.h
+
 OBJS = $(SRCS:.c=.o)
 DEPS = $(OBJS:.o=.d)
 
@@ -97,6 +105,11 @@ clean:
 fclean: clean
 	$(RM) $(NAME)
 re: fclean .WAIT all
+lint:
+	clang-tidy $(SRCS) $(HEADERS)
+norm:
+	norminette $(SRCS) $(HEADERS)
+compliance: lint norm
 
 $(NAME): $(OBJS)
 	$(AR) rcs $@ $^

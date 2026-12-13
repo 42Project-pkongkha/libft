@@ -6,20 +6,19 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/29 01:11:14 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/12/16 21:41:46 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:26:43 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "get_next_line.h"
-#include <unistd.h>
+#include <sys/types.h>
 #include <stdlib.h>
 
 ssize_t	gnl_min(ssize_t a, ssize_t b)
 {
 	if (a < b)
 		return (a);
-	else
-		return (b);
+	return (b);
 }
 
 struct s_gnl_buf_list	*gnl_lstnew(void)
@@ -39,7 +38,6 @@ struct s_gnl_buf_list	*gnl_lstadd_next(struct s_gnl_buf_list *lst,
 {
 	if (lst)
 		(lst)->next = next;
-	lst = next;
 	return (next);
 }
 

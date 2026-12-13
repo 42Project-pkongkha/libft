@@ -25,7 +25,7 @@ int	ft_atoi(const char *nptr)
 	num = 0;
 	while (ft_isdigit(*nptr))
 	{
-		num = num * 10 + (*nptr - '0') * neg;
+		num = (num * 10) + ((*nptr - '0') * neg);
 		++nptr;
 	}
 	return (num);

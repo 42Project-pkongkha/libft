@@ -12,6 +12,7 @@
 
 #include "ft_printf_conv.h"
 #include <libft.h>
+#include <stddef.h>
 
 static size_t	count_digits(unsigned int num, unsigned int base_n)
 {

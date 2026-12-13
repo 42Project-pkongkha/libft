@@ -6,11 +6,13 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 04:04:32 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/08/30 16:05:15 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:42:36 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
+#include <stddef.h>
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {

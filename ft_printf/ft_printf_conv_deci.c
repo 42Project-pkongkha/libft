@@ -6,27 +6,29 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 19:47:56 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/10/11 12:13:52 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:18:59 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
 #include "ft_printf_conv.h"
+#include <sys/types.h>
 
 static ssize_t	ft_max(ssize_t a, ssize_t b)
 {
 	if (a > b)
 		return (a);
-	else
-		return (b);
+	return (b);
 }
 
 static char	get_sign(struct s_ft_printf_info *pf_info, int num)
 {
 	if (num < 0)
 		return ('-');
-	else if (pf_info->showsign)
+	if (pf_info->showsign)
 		return ('+');
-	else if (pf_info->space)
+	if (pf_info->space)
 		return (' ');
 	return ('\0');
 }

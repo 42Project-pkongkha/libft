@@ -6,12 +6,14 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 18:32:37 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/10/10 03:47:28 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:24:44 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf_conv.h"
 #include <libft.h>
+
+#include <stddef.h>
 
 static size_t	count_digits(int num, int base_n)
 {

@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/05/04 02:27:29 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/05/21 17:21:06 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:43:49 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,5 +23,5 @@ void	ft_split_destroy(char **strs)
 	strs_o = strs;
 	while (*strs)
 		free(*strs++);
-	free(strs_o);
+	free((void *)strs_o);
 }

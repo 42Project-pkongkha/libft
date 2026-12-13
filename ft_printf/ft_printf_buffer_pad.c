@@ -12,6 +12,7 @@
 
 #include "ft_printf_buffer.h"
 #include <libft.h>
+#include <stddef.h>
 
 bool	ft_printf_buffer_pad(struct s_ft_printf_buffer *ft_printf_buffer,
 	char ch, size_t count)

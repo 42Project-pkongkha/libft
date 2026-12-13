@@ -10,6 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
 #include "ft_printf_consume.h"
 
 void	ft_printf_try_consume_flag(struct s_ft_printf_info *ft_printf_info,

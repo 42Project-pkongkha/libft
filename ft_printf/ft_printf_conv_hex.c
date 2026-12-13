@@ -6,34 +6,34 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 20:29:09 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/10/11 12:49:31 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:17:29 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
 #include "ft_printf_conv.h"
+#include <sys/types.h>
 
 static int	ft_max(int a, int b)
 {
 	if (a > b)
 		return (a);
-	else
-		return (b);
+	return (b);
 }
 
 static char	*get_base(char spec)
 {
 	if (spec == 'x')
 		return ("0123456789abcdef");
-	else
-		return ("0123456789ABCDEF");
+	return ("0123456789ABCDEF");
 }
 
 static char	*get_alt_delim(char spec)
 {
 	if (spec == 'x')
 		return ("0x");
-	else
-		return ("0X");
+	return ("0X");
 }
 
 void	ft_printf_conv_hex(struct s_ft_printf_info *pf_info, unsigned int num,
@@ -50,7 +50,7 @@ void	ft_printf_conv_hex(struct s_ft_printf_info *pf_info, unsigned int num,
 	if (pf_info->precision == -1 && pf_info->pad == '0')
 		pf_info->precision = pf_info->width;
 	num_width = ft_max(digits, pf_info->precision)
-		+ 2 * pf_info->alt * (num != 0);
+		+ (2 * pf_info->alt * (num != 0));
 	if (!pf_info->left && pf_info->width > num_width)
 		ft_printf_buffer_pad(pf_buf, ' ', pf_info->width - num_width);
 	if (pf_info->alt && num != 0)

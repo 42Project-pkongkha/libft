@@ -6,11 +6,14 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 20:26:16 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/10/11 12:18:10 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:12:52 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
 #include "ft_printf_conv.h"
+#include <sys/types.h>
 
 void	ft_printf_conv_udeci(struct s_ft_printf_info *pf_info, unsigned int num,
 	struct s_ft_printf_buffer *pf_buf)

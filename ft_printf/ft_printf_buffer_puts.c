@@ -12,6 +12,7 @@
 
 #include "ft_printf_buffer.h"
 #include <libft.h>
+#include <stddef.h>
 
 static size_t	ft_strnlen(const char *s, size_t n)
 {

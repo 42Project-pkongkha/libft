@@ -27,7 +27,7 @@ bool	ft_atoi_isoverflow(const char *nptr)
 	num = 0;
 	while (ft_isdigit(*nptr))
 	{
-		num = num * 10 + (*nptr - '0') * neg;
+		num = (num * 10) + ((*nptr - '0') * neg);
 		if ((neg == 1 && num < 0)
 			|| (neg == -1 && num > 0))
 			return (true);

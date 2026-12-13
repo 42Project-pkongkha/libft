@@ -1,2 +1,4 @@
-.obj
+*.o
+*.d
+compile_commands.json
 libft.a

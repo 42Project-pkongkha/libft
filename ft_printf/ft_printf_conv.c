@@ -6,11 +6,14 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/05 18:37:05 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/01/11 18:09:25 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:30:33 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf_conv.h"
+#include "ft_printf/ft_printf.h"
+#include "ft_printf/ft_printf_buffer.h"
+#include <stdarg.h>
 
 bool	ft_printf_conv(struct s_ft_printf_info *pf_info, va_list ap[1],
 	struct s_ft_printf_buffer *pf_buf)
@@ -25,9 +28,7 @@ bool	ft_printf_conv(struct s_ft_printf_info *pf_info, va_list ap[1],
 		ft_printf_conv_deci(pf_info, va_arg(*ap, int), pf_buf);
 	else if (pf_info->spec == 'u')
 		ft_printf_conv_udeci(pf_info, va_arg(*ap, unsigned int), pf_buf);
-	else if (pf_info->spec == 'x')
-		ft_printf_conv_hex(pf_info, va_arg(*ap, unsigned int), pf_buf);
-	else if (pf_info->spec == 'X')
+	else if (pf_info->spec == 'x' || pf_info->spec == 'X')
 		ft_printf_conv_hex(pf_info, va_arg(*ap, unsigned int), pf_buf);
 	else if (pf_info->spec == '%')
 		ft_printf_buffer_putc(pf_buf, '%');

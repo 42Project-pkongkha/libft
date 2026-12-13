@@ -6,11 +6,13 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 14:08:29 by pkongkha          #+#    #+#             */
-/*   Updated: 2025/08/30 16:02:53 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 17:42:45 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
+#include <stddef.h>
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {

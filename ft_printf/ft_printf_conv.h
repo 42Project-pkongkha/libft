@@ -6,13 +6,14 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/10 00:47:50 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/01/11 18:09:26 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 18:30:21 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FT_PRINTF_CONV_H
 # define FT_PRINTF_CONV_H
 # include <stdbool.h>
+# include <stddef.h>
 # include "ft_printf.h"
 # include "ft_printf_buffer.h"
 
