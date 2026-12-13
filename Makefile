@@ -32,6 +32,7 @@ ft_putchar_fd.c \
 ft_putendl_fd.c \
 ft_putnbr_fd.c \
 ft_putstr_fd.c \
+ft_realloc.c \
 ft_split.c \
 ft_split_destroy.c \
 ft_strcmp.c \
