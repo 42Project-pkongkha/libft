@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 03:48:49 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/12/13 15:43:57 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/13 16:54:28 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,6 +15,11 @@
 # include <stddef.h>
 # include <stdarg.h>
 # include <stdbool.h>
+# include <search.h>
+
+# ifndef HSEARCH_N_ELEMENTS
+#  define HSEARCH_N_ELEMENTS 1024
+# endif
 
 typedef struct s_list
 {
@@ -61,6 +66,7 @@ size_t	ft_strlen(const char *s);
 t_list	*ft_lstlast(t_list *lst);
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void*), void (*del)(void*));
 void	*ft_calloc(size_t nmemb, size_t size);
+ENTRY	*ft_hsearch(ENTRY item, ACTION action);
 void	*ft_memchr(const void *s, int c, size_t n);
 void	*ft_memcpy(void *dest, const void *src, size_t n);
 void	*ft_memmove(void *dest, const void *src, size_t n);
