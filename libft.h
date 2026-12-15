@@ -21,6 +21,8 @@
 #  define HSEARCH_N_ELEMENTS 1024
 # endif
 
+# define WHITESPACE_CHARS " \t\n\r\v\f"
+
 typedef struct s_list
 {
 	struct s_list	*next;
