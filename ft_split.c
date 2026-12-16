@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/03 22:32:15 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/12/13 18:32:34 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/16 11:48:05 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,13 +45,6 @@ static void	*ft_substr_clear_ret_null(char **substr)
 		free(*substr++);
 	free((void *)substr_o);
 	return (NULL);
-}
-
-static char	*ft_strchrnul(const char *s, int c)
-{
-	while (*s && *s != (char)c)
-		++s;
-	return ((char *)s);
 }
 
 char	**ft_split(char const *s, char c)

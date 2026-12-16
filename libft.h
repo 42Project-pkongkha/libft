@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 03:48:49 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/12/13 16:54:28 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/16 11:47:35 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,6 +32,7 @@ char	**ft_split(char const *s, char c);
 void	ft_split_destroy(char **strs);
 char	*ft_itoa(int n);
 char	*ft_strchr(const char *s, int c);
+char	*ft_strchrnul(const char *s, int c);
 int		ft_strcmp(const char *s1, const char *s2);
 size_t	ft_strcspn(const char *s1, const char *s2);
 char	*ft_strdup(const char *s);
