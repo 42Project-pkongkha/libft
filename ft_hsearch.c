@@ -24,6 +24,7 @@ static ENTRY	*find(ENTRY item, ENTRY *items)
 	{
 		if (ft_strcmp(items[i].key, item.key) == 0)
 			return (&items[i]);
+		++i;
 	}
 	return (NULL);
 }
@@ -46,6 +47,7 @@ static ENTRY	*enter(ENTRY item, ENTRY *items)
 			items[i].data = item.data;
 			return (&items[i]);
 		}
+		++i;
 	}
 	return (NULL);
 }
