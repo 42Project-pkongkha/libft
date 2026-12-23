@@ -37,10 +37,10 @@ ft_putstr_fd.c \
 ft_realloc.c \
 ft_split.c \
 ft_split_destroy.c \
-ft_strcmp.c \
-ft_strcspn.c \
 ft_strchr.c \
 ft_strchrnul.c \
+ft_strcmp.c \
+ft_strcspn.c \
 ft_strdup.c \
 ft_striteri.c \
 ft_strjoin.c \
@@ -51,8 +51,8 @@ ft_strmapi.c \
 ft_strncmp.c \
 ft_strnstr.c \
 ft_strrchr.c \
-ft_strstr.c \
 ft_strspn.c \
+ft_strstr.c \
 ft_strtok.c \
 ft_strtok_r.c \
 ft_strtrim.c \
