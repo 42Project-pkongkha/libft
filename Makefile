@@ -97,6 +97,7 @@ CFLAGS += -I.
 CC ?= cc
 AR ?= ar
 RM ?= rm -f
+INTERCEPT_BUILD ?= intercept-build
 
 NAME = libft.a
 
@@ -107,7 +108,9 @@ clean:
 fclean: clean
 	$(RM) $(NAME)
 re: fclean .WAIT all
-lint:
+compiledb:
+	$(INTERCEPT_BUILD) $(MAKE) re
+lint: compiledb
 	clang-tidy $(SRCS) $(HEADERS)
 norm:
 	norminette $(SRCS) $(HEADERS)
