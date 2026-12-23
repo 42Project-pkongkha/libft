@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/30 14:08:29 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/12/13 17:42:45 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/24 01:58:32 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,21 +14,21 @@
 
 #include <stddef.h>
 
-size_t	ft_strlcat(char *dst, const char *src, size_t size)
+size_t	ft_strlcat(char *restrict dst, const char *restrict src, size_t dstsize)
 {
 	char *const			dst_o = dst;
 	const char *const	src_o = src;
 	size_t				dst_len;
 
-	while (size && *dst)
+	while (dstsize && *dst)
 	{
 		++dst;
-		--size;
+		--dstsize;
 	}
 	dst_len = dst - dst_o;
-	if (!size)
+	if (!dstsize)
 		return (dst_len + ft_strlen(src));
-	while (--size && *src)
+	while (--dstsize && *src)
 		*dst++ = *src++;
 	while (*src)
 		++src;

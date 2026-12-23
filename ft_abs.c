@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/02/11 16:02:04 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/02/11 16:25:09 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/24 01:41:11 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 #include <limits.h>
 
-int	ft_abs(int n)
+int	ft_abs(int i)
 {
-	const int	mask = n >> ((sizeof(int) * CHAR_BIT) - 1);
+	const int	mask = i >> ((sizeof(int) * CHAR_BIT) - 1);
 
-	return ((n + mask) ^ mask);
+	return ((i + mask) ^ mask);
 }

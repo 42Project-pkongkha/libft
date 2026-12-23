@@ -6,34 +6,34 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/29 22:46:11 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/02/01 15:21:30 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/24 01:54:22 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stddef.h>
 
-void	*ft_memmove(void *dest, const void *src, size_t n)
+void	*ft_memmove(void *s1, const void *s2, size_t n)
 {
-	const void *const	src_o = src;
+	const void *const	s2_o = s2;
 
 	if (n)
 	{
-		if (src < dest)
+		if (s2 < s1)
 		{
-			src = (const char *)src + n - 1;
-			dest = (char *)dest + n - 1;
+			s2 = (const char *)s2 + n - 1;
+			s1 = (char *)s1 + n - 1;
 			while (1)
 			{
-				*(unsigned char *)dest = *(unsigned char *)src;
-				if (src == src_o)
+				*(unsigned char *)s1 = *(unsigned char *)s2;
+				if (s2 == s2_o)
 					break ;
-				src = (const char *)src - 1;
-				dest = (char *)dest - 1;
+				s2 = (const char *)s2 - 1;
+				s1 = (char *)s1 - 1;
 			}
 		}
-		else if (src > dest)
-			ft_memcpy(dest, src, n);
+		else if (s2 > s1)
+			ft_memcpy(s1, s2, n);
 	}
-	return (dest);
+	return (s1);
 }

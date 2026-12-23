@@ -6,7 +6,7 @@
 /*   By: pkongkha <pkongkha@student.42bangkok.com>  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 15:19:02 by pkongkha          #+#    #+#             */
-/*   Updated: 2026/12/13 17:58:11 by pkongkha         ###   ########.fr       */
+/*   Updated: 2026/12/24 01:57:33 by pkongkha         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ static size_t	ft_min_size(size_t s1, size_t s2)
 	return (s1);
 }
 
-void	*ft_realloc(void *ptr, size_t size, size_t old_size)
+void	*ft_realloc_np(void *ptr, size_t size, size_t old_size)
 {
 	void *const	new_ptr = malloc(size);
 
