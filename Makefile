@@ -53,6 +53,8 @@ ft_strnstr.c \
 ft_strrchr.c \
 ft_strstr.c \
 ft_strspn.c \
+ft_strtok.c \
+ft_strtok_r.c \
 ft_strtrim.c \
 ft_substr.c \
 ft_tolower.c \
